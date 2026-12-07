@@ -1,0 +1,393 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ay7360 — Web Development Student &amp; Aspiring UI/UX Designer</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="e79117079d5fac5a===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-purple': '#6A1B9A',
+        'hot-pink': '#E91E63',
+        'light-lavender': '#F9EDF9',
+        'pure-white': '#FFFFFF',
+        'primary': '#6A1B9A',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#F4D9FF',
+        'on-primary-container': '#2F004B',
+        'secondary': '#BC004B',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FFECEE',
+        'on-secondary-container': '#400014',
+        'surface': '#FFFBFF',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F9EDF9',
+        'surface-container': '#F4D9FF',
+        'on-surface': '#1F1A21',
+        'on-surface-variant': '#4D4351',
+        'outline': '#7F7383',
+        'outline-variant': '#EADFEA',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Poppins"', 'sans-serif'],
+        'headline': ['"Poppins"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'card-hover': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'card-hover': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'card-hover': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary-container selection:text-on-primary-container">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- 1. NAVBAR -->
+    <header class="sticky top-0 z-50 bg-surface-container-lowest/95 border-b border-outline-variant">
+      <div class="max-w-[1200px] mx-auto px-page-margin h-20 flex items-center justify-between gap-gutter-md">
+        <a href="../portfolio-home/PortfolioHome.html" class="font-headline text-headline-md text-primary tracking-tight flex items-center gap-0.5 shrink-0">
+          <span data-design-text-token="headline-md">ay7360</span>
+          <span class="w-2 h-2 rounded-full bg-hot-pink inline-block ml-1" aria-hidden="true"></span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="../portfolio-home/PortfolioHome.html" aria-current="page" class="font-label text-label-lg text-primary transition-colors duration-state-change" data-design-text-token="label-lg">Home</a>
+          <a href="../portfolio-about/PortfolioAbout.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="label-lg">About</a>
+          <a href="../portfolio-home/PortfolioHome.html#skills" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="label-lg">Skills</a>
+          <a href="../portfolio-projects/PortfolioProjects.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="label-lg">Projects</a>
+          <a href="../portfolio-contact/PortfolioContact.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="label-lg">Contact</a>
+        </nav>
+
+        <!-- COMPONENT: button-icon -->
+        <button id="mobile-menu-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface-container-low text-primary hover:bg-primary hover:text-on-primary transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+      </div>
+
+      <!-- Mobile Dropdown Menu -->
+      <div id="mobile-menu" class="hidden md:hidden bg-surface-container-lowest border-t border-outline-variant px-page-margin py-gutter-md">
+        <nav aria-label="Mobile navigation" class="flex flex-col gap-gutter-sm">
+          <a href="../portfolio-home/PortfolioHome.html" class="py-2 font-label text-label-lg text-primary" data-design-text-token="label-lg">Home</a>
+          <a href="../portfolio-about/PortfolioAbout.html" class="py-2 font-label text-label-lg text-on-surface-variant hover:text-primary" data-design-text-token="label-lg">About</a>
+          <a href="../portfolio-home/PortfolioHome.html#skills" class="py-2 font-label text-label-lg text-on-surface-variant hover:text-primary" data-design-text-token="label-lg">Skills</a>
+          <a href="../portfolio-projects/PortfolioProjects.html" class="py-2 font-label text-label-lg text-on-surface-variant hover:text-primary" data-design-text-token="label-lg">Projects</a>
+          <a href="../portfolio-contact/PortfolioContact.html" class="py-2 font-label text-label-lg text-on-surface-variant hover:text-primary" data-design-text-token="label-lg">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- 2. HERO SECTION -->
+      <section id="home" class="bg-surface py-gutter-xl md:py-section">
+        <div class="max-w-[1200px] mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-7 flex flex-col items-start gap-gutter-lg order-2 lg:order-1">
+            <!-- COMPONENT: badge-status -->
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-sm px-3.5 py-1.5 rounded-full bg-surface-container-low border border-outline-variant text-primary">
+              <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" aria-hidden="true" class="inline-block w-2 h-2 rounded-full bg-hot-pink"></span>
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">Learning. Designing. Growing.</span>
+            </span>
+
+            <div class="flex flex-col gap-gutter-sm">
+              <p class="font-title text-title-lg text-secondary" data-design-text-token="title-lg">
+                Web Development Student
+              </p>
+              <h1 class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance" data-design-text-token="display-lg">
+                Hi, I&#39;m <span class="text-primary">ay7360</span>
+              </h1>
+            </div>
+
+            <p class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+              I am currently learning Web Development and UI/UX Design. I love to turn ideas into beautiful websites.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+              <!-- COMPONENT: button-primary -->
+              <a href="../portfolio-projects/PortfolioProjects.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-primary text-on-primary shadow-md hover:bg-secondary hover:-translate-y-0.5 transition-transform transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">View My Work</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 order-1 lg:order-2 flex justify-center lg:justify-end">
+            <div class="w-full max-w-sm rounded-xl bg-surface-container-low p-3 border border-outline-variant shadow-lg">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDhOr6cd__6BXRf5X8cxkwP58SFXJTRw6M2eLfAj3XELdbLa7cs5bI0hexNeecDXMm0wQx-ee7E_p2eCMwJ5WBo05CVqpgFry1YGb3bqqK0k0R7oR6GiKRA8wYVX5FUp48fmEmNfS9GysmYNdDcy0BZiPfsilEK2lU0owX-grzKYi_THoAfudGyfcmhHaw0yvWVBFhpRmLrK2KswROQArMs5Q-MKKj2RWSTT9C_RUcjmX2XKXAjhxzhCfc" alt="Illustration of ay7360 smiling with a laptop showing colorful code" class="w-full aspect-square object-cover rounded-lg bg-pure-white" data-stitch-original-src="6334643dc6e47421===../../images/hero_coder_girl.jpg">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. ABOUT PREVIEW SECTION -->
+      <section id="about-preview" class="bg-surface-container-low py-section">
+        <div class="max-w-[1200px] mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-8 flex flex-col gap-gutter-md">
+            <p class="font-label text-label-lg text-secondary" data-design-text-token="label-lg">About Me</p>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+              Aspiring UI/UX Designer &amp; Frontend Builder
+            </h2>
+            <p class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+              Based in Rahim Yar Khan, Pakistan, I am a dedicated Web Development student practicing modern HTML, CSS, JavaScript, and Figma every day to craft clean, user-friendly websites.
+            </p>
+          </div>
+
+          <div class="lg:col-span-4 flex lg:justify-end">
+            <!-- COMPONENT: button-secondary -->
+            <a href="../portfolio-about/PortfolioAbout.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-surface-container-lowest text-primary border border-primary/30 hover:bg-primary hover:text-on-primary hover:-translate-y-0.5 transition-transform transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">More About Me</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">person</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. WHAT I AM LEARNING (7 SKILLS) -->
+      <section id="skills" class="bg-surface py-section">
+        <div class="max-w-[1200px] mx-auto px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <p class="font-label text-label-lg text-secondary" data-design-text-token="label-lg">Learning Progress</p>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">
+                What I Am Learning
+              </h2>
+            </div>
+            <p class="font-body text-body-md text-on-surface-variant max-w-md text-pretty" data-design-text-token="body-md">
+              Tracking my honest growth as a student across frontend code, responsive layouts, and UI/UX design tools.
+            </p>
+          </div>
+
+          <div class="bg-surface-container-lowest rounded-xl p-gutter-lg md:p-gutter-xl border border-outline-variant shadow-sm grid grid-cols-1 md:grid-cols-2 gap-x-gutter-xl gap-y-gutter-lg">
+            <!-- 1. HTML 85% -->
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">HTML</span>
+                <span class="font-label text-label-lg text-primary tabular-nums shrink-0" data-design-text-token="label-lg">85%</span>
+              </div>
+              <div class="w-full h-3 rounded-full bg-surface-container-low overflow-hidden" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" aria-label="HTML learning progress 85 percent">
+                <div class="h-full rounded-full bg-primary w-[85%]"></div>
+              </div>
+            </div>
+
+            <!-- 2. CSS 80% -->
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">CSS</span>
+                <span class="font-label text-label-lg text-primary tabular-nums shrink-0" data-design-text-token="label-lg">80%</span>
+              </div>
+              <div class="w-full h-3 rounded-full bg-surface-container-low overflow-hidden" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" aria-label="CSS learning progress 80 percent">
+                <div class="h-full rounded-full bg-primary w-[80%]"></div>
+              </div>
+            </div>
+
+            <!-- 3. UI/UX Design (Figma) 70% -->
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">UI/UX Design (Figma)</span>
+                <span class="font-label text-label-lg text-secondary tabular-nums shrink-0" data-design-text-token="label-lg">70%</span>
+              </div>
+              <div class="w-full h-3 rounded-full bg-surface-container-low overflow-hidden" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100" aria-label="UI/UX Design Figma learning progress 70 percent">
+                <div class="h-full rounded-full bg-hot-pink w-[70%]"></div>
+              </div>
+            </div>
+
+            <!-- 4. JavaScript (Learning) 50% -->
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">JavaScript (Learning)</span>
+                <span class="font-label text-label-lg text-secondary tabular-nums shrink-0" data-design-text-token="label-lg">50%</span>
+              </div>
+              <div class="w-full h-3 rounded-full bg-surface-container-low overflow-hidden" role="progressbar" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100" aria-label="JavaScript learning progress 50 percent">
+                <div class="h-full rounded-full bg-hot-pink w-[50%]"></div>
+              </div>
+            </div>
+
+            <!-- 5. Git & GitHub 75% -->
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Git &amp; GitHub</span>
+                <span class="font-label text-label-lg text-primary tabular-nums shrink-0" data-design-text-token="label-lg">75%</span>
+              </div>
+              <div class="w-full h-3 rounded-full bg-surface-container-low overflow-hidden" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" aria-label="Git and GitHub learning progress 75 percent">
+                <div class="h-full rounded-full bg-primary w-[75%]"></div>
+              </div>
+            </div>
+
+            <!-- 6. Responsive Design 80% -->
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Responsive Design</span>
+                <span class="font-label text-label-lg text-primary tabular-nums shrink-0" data-design-text-token="label-lg">80%</span>
+              </div>
+              <div class="w-full h-3 rounded-full bg-surface-container-low overflow-hidden" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" aria-label="Responsive Design learning progress 80 percent">
+                <div class="h-full rounded-full bg-primary w-[80%]"></div>
+              </div>
+            </div>
+
+            <!-- 7. Bootstrap 65% -->
+            <div class="flex flex-col gap-gutter-sm md:col-span-2">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Bootstrap</span>
+                <span class="font-label text-label-lg text-secondary tabular-nums shrink-0" data-design-text-token="label-lg">65%</span>
+              </div>
+              <div class="w-full h-3 rounded-full bg-surface-container-low overflow-hidden" role="progressbar" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100" aria-label="Bootstrap learning progress 65 percent">
+                <div class="h-full rounded-full bg-hot-pink w-[65%]"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. MY PRACTICE PROJECTS (ONLY 2 CARDS) -->
+      <section id="projects" class="bg-surface-container-low py-section">
+        <div class="max-w-[1200px] mx-auto px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs max-w-2xl">
+            <p class="font-label text-label-lg text-secondary" data-design-text-token="label-lg">Student Showcase</p>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">
+              My Practice Projects
+            </h2>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Hands-on projects built while practicing responsive layouts and clean UI design.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+            <!-- Project 1: Responsive Cafe Page -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-surface-container-lowest rounded-lg overflow-hidden shadow-sm border border-outline-variant hover:shadow-md hover:-translate-y-1 transition-transform duration-card-hover ease-card-hover flex flex-col justify-between">
+              <div class="p-gutter-lg flex flex-col gap-gutter-md">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBKK1VdtEWD2D4feFOPq_NxzZA5hkmHpouc8fDVeKFIHqxjqYK_OYz58zMTROPec4anxUc5-TGEFwGJ6gavdj7BMeLmJCLc9lg970TF3TpMpmw_OMFFKioZ2Ckslq8H2YqsalHBA3PUA8QkasL3ySNrPjpkbVwPlQR2KMZs5gNtvMN_LBLJisg0EbXel3xbLA1CCOxuBqlPmLfS0vjcX1cBwoEoAAwaRPEsk_78iBRLJjNei9G3pNzTBBMkzOs" alt="Responsive Cafe Page mockup on laptop and smartphone" class="w-full aspect-video object-cover rounded-md" data-stitch-original-src="4fbf4a76cd024142===../../images/cafe_website_mockup.jpg">
+                <header class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-primary" data-design-text-token="label-sm">HTML • CSS</span>
+                  <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Responsive Cafe Page</h3>
+                </header>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  A responsive cafe website I made while learning HTML and CSS. It works perfectly on mobile and laptop.
+                </p>
+              </div>
+              <footer class="px-gutter-lg pb-gutter-lg pt-gutter-xs">
+                <a href="../portfolio-projects/PortfolioProjects.html#cafe-project" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-primary hover:text-secondary transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">View Project</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- Project 2: Mobile App Concept -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-surface-container-lowest rounded-lg overflow-hidden shadow-sm border border-outline-variant hover:shadow-md hover:-translate-y-1 transition-transform duration-card-hover ease-card-hover flex flex-col justify-between">
+              <div class="p-gutter-lg flex flex-col gap-gutter-md">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCUFH7bpSN_gAv7yeDUigW1q9iXkxyIAqKGNOwgucStlZnLr_nfbIKlrBqT0YBEDCtDjtyCWHhFywjwvTUmQdffWih9shmeYTu4KR91TBth77YSLwLH7-CfhjWh3x9VI-jStkYApmHPl5JpVp7Y2zEx1TLTTw2n-euTMem79WUGmt9w9HuXlZ5FBkiMfPganWQkxTc4hcPSa2t_KisfR__Vi341LDIL18qd5hpq4iORFQKccaIGG4n_GmA" alt="Food and Delivery mobile app UI concept displayed on two smartphones" class="w-full aspect-video object-cover rounded-md" data-stitch-original-src="884635f134d681bc===../../images/food_app_mockup.jpg">
+                <header class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-primary" data-design-text-token="label-sm">Figma • UI/UX</span>
+                  <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Mobile App Concept</h3>
+                </header>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  A mobile app UI concept designed in Figma. A clean food delivery app design.
+                </p>
+              </div>
+              <footer class="px-gutter-lg pb-gutter-lg pt-gutter-xs">
+                <a href="../portfolio-projects/PortfolioProjects.html#food-app-project" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-primary hover:text-secondary transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">View Project</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+                </a>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 6. FOOTER -->
+    <footer class="bg-surface-container-lowest border-t border-outline-variant py-gutter-xl">
+      <div class="max-w-[1200px] mx-auto px-page-margin flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+        <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+          Made with ❤️ by ay7360 | 2026
+        </p>
+        <p class="font-label text-label-sm text-primary" data-design-text-token="label-sm">
+          Learning. Designing. Growing.
+        </p>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var menuBtn = document.getElementById('mobile-menu-btn');
+      var mobileMenu = document.getElementById('mobile-menu');
+      if (menuBtn && mobileMenu) {
+        menuBtn.addEventListener('click', function () {
+          var isHidden = mobileMenu.classList.contains('hidden');
+          mobileMenu.classList.toggle('hidden');
+          menuBtn.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
